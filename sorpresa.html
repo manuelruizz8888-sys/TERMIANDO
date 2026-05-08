@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para la mejor mamá 💖</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h1>Feliz Día Mamá 💐</h1>
+    <p id="frase"></p>
+
+    <button onclick="abrirCarta()">Abrir Carta 💌</button>
+
+    <div id="sobre" class="sobre">
+        <div class="carta">
+            <p>
+                Mamá, reconozco todo el esfuerzo que haces por mí y todo lo que me has ayudado a crecer.
+                Gracias por tu apoyo constante y por nunca dejarme solo en los momentos difíciles.
+            </p>
+        </div>
+    </div>
+
+    <h2>📸 Nuestros recuerdos</h2>
+
+    <div class="galeria-container">
+        <button class="prev">⬅</button>
+
+        <div class="galeria" id="galeria">
+            <img src="Imagenes/foto1.jpeg">
+            <img src="Imagenes/foto2.jpeg">
+            <img src="Imagenes/foto3.jpeg">
+             <img src="Imagenes/foto4.jpeg">
+            <img src="Imagenes/foto5.jpeg">
+        </div>
+
+        <button class="next">➡</button>
+    </div>
+
+    <h2>⏳ Tiempo juntos</h2>
+    <p id="tiempo"></p>
+</div>
+
+<canvas id="corazonesCanvas"></canvas>
+
+<script src="logica.js"></script>
+</body>
+</html>
